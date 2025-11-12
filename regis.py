@@ -36,9 +36,7 @@ def add_user(username, password):
         conn.close()
         return False
 
-# ==============================
-# Tampilan register
-# ==============================
+
 st.markdown("""
     <div style='text-align:center'>
         <h1 style='color:#4CAF50;'>🥗 NutriPick</h1>
@@ -70,9 +68,7 @@ if st.button("Daftar", use_container_width=True):
         else:
             st.error("❌ Username sudah terdaftar, silakan gunakan nama lain.")
 
-# ==============================
-# Footer
-# ==============================
+
 st.markdown("""
     <hr>
     <p style='text-align:center; color:gray; font-size:13px;'>
